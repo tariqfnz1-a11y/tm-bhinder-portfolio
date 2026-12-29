@@ -1,0 +1,6 @@
+# Allow search engines to index this public portfolio
+User-agent: *
+Allow: /
+
+# Update this URL if the portfolio is moved to a custom domain
+Sitemap: https://tariqfnz1-a11y.github.io/tm-bhinder-portfolio/sitemap.xml
